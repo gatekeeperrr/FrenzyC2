@@ -12,7 +12,7 @@ int aes_encrypt(char* plaintext, int plaintext_len, char* key, char* iv, char* o
     BCRYPT_ALG_HANDLE hAlg;
     BCRYPT_KEY_HANDLE hKey;
     char iv_copy[16];
-    memcpy(iv_copy, iv, 16);  // BCrypt modifiziert den IV
+    memcpy(iv_copy, iv, 16);  
 
     BCryptOpenAlgorithmProvider(&hAlg, BCRYPT_AES_ALGORITHM, NULL, 0); // opens aes algorythm
     BCryptSetProperty(hAlg, BCRYPT_CHAINING_MODE, (PUCHAR)BCRYPT_CHAIN_MODE_CBC, sizeof(BCRYPT_CHAIN_MODE_CBC), 0); // cypher block chaining
