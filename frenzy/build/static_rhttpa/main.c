@@ -86,34 +86,34 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
 
     // Winsock initialisieren
     if (WSAStartup(MAKEWORD(2, 2), &wsa) != 0) {
-        printf("WSAStartup fehlgeschlagen\n");
+        printf("WSAStartup failed\n");
         return 1;
     }
 
     sock = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
 
     if (sock == INVALID_SOCKET) {
-        printf("Socket fehlgeschlagen\n");
+        printf("Socket failed\n");
         WSACleanup();
         return 1;
     }
 
-    // Server konfigurieren
+   
     memset(&server, 0, sizeof(server));
 
     server.sin_family = AF_INET;
     server.sin_port = htons(8080);
     inet_pton(AF_INET, "127.0.0.1", &server.sin_addr);
 
-    // Verbindung herstellen
+   
     if (connect(sock, (struct sockaddr*)&server, sizeof(server)) == SOCKET_ERROR) {
-        printf("Connect fehlgeschlagen: %d\n", WSAGetLastError());
+        printf("Connect failed: %d\n", WSAGetLastError());
         closesocket(sock);
         WSACleanup();
         return 1;
     }
 
-    printf("Verbunden!\n");
+    printf("connected!\n");
 
 
 
@@ -121,7 +121,7 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
 
     while(1) {
         encrypted_send_http(sock, next_message, strlen(next_message), key);
-        strcpy(next_message, "POLL");  // reset für nächste Runde
+        strcpy(next_message, "POLL");  // reset for next round
 
         char response[4096];
         int received = encrypted_recv_http(sock, response, sizeof(response), key);
@@ -142,7 +142,7 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
     }
 
     
-    // Aufräumen
+    // cleanup
     closesocket(sock);
     WSACleanup();
 
