@@ -1,0 +1,6 @@
+
+wires_loader | x64 | windows | tcp | loader with sandbox evasion
+
+static_rsta | x64 | windows | tcp | reverse shell tcp agent
+
+static_rshttpa | x64 | windows | http | reverse shell http agent

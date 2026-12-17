@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\utils">
+      <UniqueIdentifier>{ff78ad3d-bf44-4671-9ffd-5391f0fe303f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\listener">
+      <UniqueIdentifier>{46be3f69-df87-4fe7-9dc1-764434ec62cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\agents">
+      <UniqueIdentifier>{f15e2873-cbe6-401b-96f8-6211a6f6254d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\payloads">
+      <UniqueIdentifier>{4af6d98a-4eb8-41e9-9e17-48eef4f7c980}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="frenzy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="cli_main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\current_time.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\config.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\help_menu.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="listener\listener_tcp.c">
+      <Filter>Source Files\listener</Filter>
+    </ClCompile>
+    <ClCompile Include="listener\listener_main.c">
+      <Filter>Source Files\listener</Filter>
+    </ClCompile>
+    <ClCompile Include="listener\listener_help_menu.c">
+      <Filter>Source Files\listener</Filter>
+    </ClCompile>
+    <ClCompile Include="agents\agent_interact.c">
+      <Filter>Source Files\agents</Filter>
+    </ClCompile>
+    <ClCompile Include="listener\listener_remove.c">
+      <Filter>Source Files\listener</Filter>
+    </ClCompile>
+    <ClCompile Include="listener\listener_http.c">
+      <Filter>Source Files\listener</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\generate_id.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="agents\agent_main.c">
+      <Filter>Source Files\agents</Filter>
+    </ClCompile>
+    <ClCompile Include="agents\agent_help_menu.c">
+      <Filter>Source Files\agents</Filter>
+    </ClCompile>
+    <ClCompile Include="payloads\payload_main.c">
+      <Filter>Source Files\payloads</Filter>
+    </ClCompile>
+    <ClCompile Include="payloads\payload_help_menu.c">
+      <Filter>Source Files\payloads</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\crypto.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\agents_widget.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\logs_widget.c">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="cli_main.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\current_time.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\config.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\help_menu.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="listener\listener_tcp.h">
+      <Filter>Source Files\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="listener\listener_main.h">
+      <Filter>Source Files\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="listener\listener_help_menu.h">
+      <Filter>Source Files\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="agents\agent_interact.h">
+      <Filter>Source Files\agents</Filter>
+    </ClInclude>
+    <ClInclude Include="listener\listener_remove.h">
+      <Filter>Source Files\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="listener\listener_http.h">
+      <Filter>Source Files\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\generate_id.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="agents\agent_main.h">
+      <Filter>Source Files\agents</Filter>
+    </ClInclude>
+    <ClInclude Include="agents\agent_help_menu.h">
+      <Filter>Source Files\agents</Filter>
+    </ClInclude>
+    <ClInclude Include="payloads\payload_main.h">
+      <Filter>Source Files\payloads</Filter>
+    </ClInclude>
+    <ClInclude Include="payloads\payload_help_menu.h">
+      <Filter>Source Files\payloads</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\crypto.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\agents_widget.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\logs_widget.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="payloads\payloads.idx">
+      <Filter>Source Files\payloads</Filter>
+    </None>
+    <None Include="payloads\wires_loader.txt">
+      <Filter>Source Files\payloads</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="payloads\static_rsta.txt">
+      <Filter>Source Files\payloads</Filter>
+    </Text>
+    <Text Include="static_rshttpa.txt">
+      <Filter>Source Files\payloads</Filter>
+    </Text>
+    <Text Include="todo.txt" />
+  </ItemGroup>
+</Project>

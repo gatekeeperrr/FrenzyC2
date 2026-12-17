@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="frenzy/frenzy.vcxproj" Id="1a763c4c-d960-42fd-8100-6458dc3a7bb2" />
+</Solution>

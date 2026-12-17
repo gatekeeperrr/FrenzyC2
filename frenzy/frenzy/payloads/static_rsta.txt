@@ -1,0 +1,19 @@
+Name:        static_rsta
+OS:          windows
+Arch:        x64
+Type:        tcp
+Description: simple reverse shell tcp agent
+
+Functions:
+  - reverse shell tcp connection
+  - command execution
+  - jitter customization from C2
+  - encrypted communication via AES
+  - cleanup
+
+Command                            Description
+---------                          -----------
+ ping                              agent answers with pong
+ shell  <command>                  execute command on target
+ jitter <sleep> <percent>          change beacon interval (e.g. jitter 10 20)
+ cleanup                           self-delete agent (irreversible!)

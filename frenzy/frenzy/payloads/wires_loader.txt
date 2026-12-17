@@ -1,0 +1,12 @@
+Name:        wires_loader
+OS:          windows
+Arch:        x64
+Type:        tcp
+Description: loader with simple evasion
+
+Functions:
+  - OS language check
+  - simple Debugger detection (eg. IsDebuggerPresent)
+  - jitter
+  - cleanup
+  - load stage2 or main-implant

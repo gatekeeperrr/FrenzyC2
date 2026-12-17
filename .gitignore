@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+
+# Build output
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog/
+*.recipe
+*.idb
+*.exp
+*.lib
+*.lastbuildstate
+*.iobj
+*.ipdb
+*.exe
+
+# Claude
+.claude/
+
+# Noctua (private implant)
+build/noctua/
+
+# Notes
+todo.txt
+
+# Misc
+imgui.ini
+screenshots/
+*.suo
+*.sdf
+*.opensdf
